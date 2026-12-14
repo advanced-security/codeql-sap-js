@@ -1,5 +1,5 @@
 {
-  "CodeQLCLI": "2.27.6",
-  "CodeQLStandardLibrary": "codeql-cli/v2.27.6",
-  "CodeQLCLIBundle": "codeql-bundle-v2.27.6"
+  "CodeQLCLI": "2.27.7",
+  "CodeQLStandardLibrary": "codeql-cli/v2.27.7",
+  "CodeQLCLIBundle": "codeql-bundle-v2.27.7"
 }

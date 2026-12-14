@@ -2,7 +2,7 @@
 library: true
 warnOnImplicitThis: false
 name: advanced-security/javascript-heuristic-models
-version: 2.27.6
+version: 2.27.7
 extensionTargets:
   codeql/javascript-all: "^3.0.2"
 dataExtensions:
